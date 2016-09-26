@@ -3,7 +3,7 @@ Implementing mock services for a weather predictor using a microservice architec
 
 ##  Tools used:
 * CI : Travis CI
-* CD : AWS CodeDeploy
+* CD : AWS CodeDeploy (Application: SGA-TeamOmni)
 * Storage : Amazon S3 
 
 ## Components:
