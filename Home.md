@@ -7,12 +7,29 @@
 
 ##Milestone 1: Microservices with DevOps
 
-Tools used:
+**Tools used:**
 * CI : Travis CI
 * CD : AWS CodeDeploy
 * Storage : Amazon S3 
 
-Branches:
+**Components:**
+*UI
+* Orchestration Engine
+* Microservice B : Data Ingestor
+* Microservice C : Storm Detection
+* Microservice D : Storm Clustering
+* Microservice E : Forecast Trigger
+* Microservice F : Run Weather Forecast
+
+
+
+UI:
+ Portal where the user sends a request to access the service.
+ 
+
+ Branch: feature-UI
+ Build : [![Build Status](https://api.travis-ci.org/airavata-courses/TeamOmni.svg?branch=feature-orchestrationengine)](https://travis-ci.org/airavata-courses/TeamOmni)
+   
 
 
 
