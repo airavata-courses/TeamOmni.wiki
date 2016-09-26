@@ -1,14 +1,13 @@
 
-##Milestone 1: Microservices with DevOps
 Implementing mock services for a weather predictor using a microservice architecture.
 
-**Tools used:**
+##  Tools used:
 * CI : Travis CI
 * CD : AWS CodeDeploy
 * Storage : Amazon S3 
 
-**Components:**
-* UI
+## Components:
+* [UI](#UI)
 * Orchestration Engine
 * Microservice B : Data Ingestor
 * Microservice C : Storm Detection
@@ -20,7 +19,7 @@ The service can be accessed through the following link:
 
 
 
-UI: <br />
+###UI: <br />
  Portal where the user sends a request to access the service.
 
  Branch: feature-UI <br />
