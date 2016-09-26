@@ -25,32 +25,32 @@ The service can be accessed through the following link:
 
 
 
-UI:
+UI: <br />
  Portal where the user sends a request to access the service.
 
  Branch: feature-UI <br />
  Build : [![Build Status](https://api.travis-ci.org/airavata-courses/TeamOmni.svg?branch=feature-orchestrationengine)](https://travis-ci.org/airavata-courses/TeamOmni)
  
-Orchestration Engine:
+Orchestration Engine: <br />
  Branch: feature-orchestrationengine <br />
  Build : [![Build Status](https://api.travis-ci.org/airavata-courses/TeamOmni.svg?branch=feature-orchestrationengine)](https://travis-ci.org/airavata-courses/TeamOmni)
 
-Data Ingestor:
+Data Ingestor: <br />
  Branch: feature-microservice-B <br />
  Build : [![Build Status](https://api.travis-ci.org/airavata-courses/TeamOmni.svg?branch=feature-microservice-B)](https://travis-ci.org/airavata-courses/TeamOmni)
 
-Storm Detection:
+Storm Detection: <br />
  Branch: feature-microservice-C <br />
  Build : [![Build Status](https://api.travis-ci.org/airavata-courses/TeamOmni.svg?branch=feature-microservice-C)](https://travis-ci.org/airavata-courses/TeamOmni)  
 
-Storm Clustering:
+Storm Clustering: <br />
  Branch: feature-microservice-D <br />
  Build : [![Build Status](https://api.travis-ci.org/airavata-courses/TeamOmni.svg?branch=feature-microservice-D)](https://travis-ci.org/airavata-courses/TeamOmni)  
 
- Forecast Trigger:
+ Forecast Trigger: <br />
  Branch: feature-microservice-E <br />
  Build : [![Build Status](https://api.travis-ci.org/airavata-courses/TeamOmni.svg?branch=feature-microservice-E)](https://travis-ci.org/airavata-courses/TeamOmni)  
 
-Run Weather Forecast:
+Run Weather Forecast: <br />
  Branch: feature-microservice-F  <br />
  Build : [![Build Status](https://api.travis-ci.org/airavata-courses/TeamOmni.svg?branch=feature-microservice-F)](https://travis-ci.org/airavata-courses/TeamOmni)  
