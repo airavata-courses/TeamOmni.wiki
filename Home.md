@@ -28,29 +28,29 @@ The service can be accessed through the following link:
 UI:
  Portal where the user sends a request to access the service.
 
- Branch: feature-UI
+ Branch: feature-UI <br />
  Build : [![Build Status](https://api.travis-ci.org/airavata-courses/TeamOmni.svg?branch=feature-orchestrationengine)](https://travis-ci.org/airavata-courses/TeamOmni)
  
 Orchestration Engine:
- Branch: feature-orchestrationengine
+ Branch: feature-orchestrationengine <br />
  Build : [![Build Status](https://api.travis-ci.org/airavata-courses/TeamOmni.svg?branch=feature-orchestrationengine)](https://travis-ci.org/airavata-courses/TeamOmni)
 
 Data Ingestor:
- Branch: feature-microservice-B
+ Branch: feature-microservice-B <br />
  Build : [![Build Status](https://api.travis-ci.org/airavata-courses/TeamOmni.svg?branch=feature-microservice-B)](https://travis-ci.org/airavata-courses/TeamOmni)
 
 Storm Detection:
- Branch: feature-microservice-C
+ Branch: feature-microservice-C <br />
  Build : [![Build Status](https://api.travis-ci.org/airavata-courses/TeamOmni.svg?branch=feature-microservice-C)](https://travis-ci.org/airavata-courses/TeamOmni)  
 
 Storm Clustering:
- Branch: feature-microservice-D
+ Branch: feature-microservice-D <br />
  Build : [![Build Status](https://api.travis-ci.org/airavata-courses/TeamOmni.svg?branch=feature-microservice-D)](https://travis-ci.org/airavata-courses/TeamOmni)  
 
  Forecast Trigger:
- Branch: feature-microservice-E
+ Branch: feature-microservice-E <br />
  Build : [![Build Status](https://api.travis-ci.org/airavata-courses/TeamOmni.svg?branch=feature-microservice-E)](https://travis-ci.org/airavata-courses/TeamOmni)  
 
 Run Weather Forecast:
- Branch: feature-microservice-F
+ Branch: feature-microservice-F  <br />
  Build : [![Build Status](https://api.travis-ci.org/airavata-courses/TeamOmni.svg?branch=feature-microservice-F)](https://travis-ci.org/airavata-courses/TeamOmni)  
