@@ -30,27 +30,34 @@ UI: <br />
 
  Branch: feature-UI <br />
  Build : [![Build Status](https://api.travis-ci.org/airavata-courses/TeamOmni.svg?branch=feature-orchestrationengine)](https://travis-ci.org/airavata-courses/TeamOmni)
- 
+ Technology: Angular.JS
+
 Orchestration Engine: <br />
  Branch: feature-orchestrationengine <br />
  Build : [![Build Status](https://api.travis-ci.org/airavata-courses/TeamOmni.svg?branch=feature-orchestrationengine)](https://travis-ci.org/airavata-courses/TeamOmni)
+Language and Framework:
 
 Data Ingestor: <br />
  Branch: feature-microservice-B <br />
  Build : [![Build Status](https://api.travis-ci.org/airavata-courses/TeamOmni.svg?branch=feature-microservice-B)](https://travis-ci.org/airavata-courses/TeamOmni)
+ Language and Framework:
 
 Storm Detection: <br />
  Branch: feature-microservice-C <br />
  Build : [![Build Status](https://api.travis-ci.org/airavata-courses/TeamOmni.svg?branch=feature-microservice-C)](https://travis-ci.org/airavata-courses/TeamOmni)  
+Language and Framework:
 
 Storm Clustering: <br />
  Branch: feature-microservice-D <br />
  Build : [![Build Status](https://api.travis-ci.org/airavata-courses/TeamOmni.svg?branch=feature-microservice-D)](https://travis-ci.org/airavata-courses/TeamOmni)  
+Language and Framework:
 
  Forecast Trigger: <br />
  Branch: feature-microservice-E <br />
  Build : [![Build Status](https://api.travis-ci.org/airavata-courses/TeamOmni.svg?branch=feature-microservice-E)](https://travis-ci.org/airavata-courses/TeamOmni)  
+Language and Framework:
 
 Run Weather Forecast: <br />
  Branch: feature-microservice-F  <br />
  Build : [![Build Status](https://api.travis-ci.org/airavata-courses/TeamOmni.svg?branch=feature-microservice-F)](https://travis-ci.org/airavata-courses/TeamOmni)  
+Language and Framework:
