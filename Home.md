@@ -13,7 +13,7 @@
 * Storage : Amazon S3 
 
 **Components:**
-*UI
+* UI
 * Orchestration Engine
 * Microservice B : Data Ingestor
 * Microservice C : Storm Detection
