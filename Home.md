@@ -5,6 +5,13 @@
  * Ameya Advankar (git: Ameya05 / iu: aadvanka )
  * Karan Shah (git: karanshah126 / iu: karanshah126)
 
+# Milestones:
+* [Milestone 1](https://github.com/airavata-courses/TeamOmni/wiki/Milestone%201)
+* Milestone 2
+* Milestone 3
+* Milestone 4
+
+
 ##Milestone 1: Microservices with DevOps
 
 **Tools used:**
