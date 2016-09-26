@@ -7,7 +7,7 @@ Implementing mock services for a weather predictor using a microservice architec
 * Storage : Amazon S3 
 
 ## Components:
-* [UI](#UI)
+* [UI](https://github.com/airavata-courses/TeamOmni/wiki/Milestone-1:-Microservices-with-DevOps#UI)
 * Orchestration Engine
 * Microservice B : Data Ingestor
 * Microservice C : Storm Detection
