@@ -76,5 +76,5 @@ Language and Framework: Java8, Jersey
  - Microservice E - Forecast Trigger : release-microservice-E
  - Microservice F - Run Weather Forecast : release-microservice-F
 
-* A dummy file can be made and pushed into each of these repositories to initiate build for each of them at Travis CI. Thus, the projects shall be uploaded on Amazon S3. AWS CodeDeploy is configured to deploy these projects on the EC2 instance
+* A dummy deploy.txt file can be made and pushed into the root for each of these branches to initiate the Travis CI/AWS Code Deploy. <br /> Travis CI will first build/test it and then upload the zipped file to [Amazon S3](https://console.aws.amazon.com/s3/home?region=us-west-2#&bucket=sga-team-omni&prefix=). <br /> Travis CI will later invoke the AWS Codedeploy for application SGA-TeamOmni which will deploy the apps to the EC2 Ubuntu instance.
  
