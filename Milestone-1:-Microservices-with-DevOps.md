@@ -70,7 +70,7 @@ Language and Framework: Java8, Jersey
 ##Running the CI/CD flow
 * link to the original repo : https://github.com/airavata-courses/TeamOmni .<br /> link to forked repository: https://github.com/Ameya05/TeamOmni. 
 * Following are the release branches which need to be built for the respective components: <br />
- UI : [release-orchestrationengine](https://github.com/Ameya05/TeamOmni/tree/release-orchestrationengine)
+ - UI : [release-orchestrationengine](https://github.com/Ameya05/TeamOmni/tree/release-orchestrationengine)
  - Orchestration Engine : [release-orchestrationengine](https://github.com/Ameya05/TeamOmni/tree/release-orchestrationengine)
  - Microservice B - Data Ingestor : [release-microservice-B](https://github.com/Ameya05/TeamOmni/tree/release-microservice-B)
  - Microservice C - Storm Detection : [release-microservice-C](https://github.com/Ameya05/TeamOmni/tree/release-microservice-C)
