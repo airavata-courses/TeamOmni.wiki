@@ -70,13 +70,17 @@ Language and Framework: Java8, Jersey
 ##Running the CI/CD flow
 * link to the original repo : https://github.com/airavata-courses/TeamOmni .<br /> link to forked repository: https://github.com/Ameya05/TeamOmni. 
 * Following are the release branches which need to be built for the respective components: <br />
- - UI : release-orchestrationengine
- - Orchestration Engine : release-orchestrationengine
- - Microservice B - Data Ingestor : release-microservice-B
- - Microservice C - Storm Detection : release-microservice-C
- - Microservice D - Storm Clustering : release-microservice-D
- - Microservice E - Forecast Trigger : release-microservice-E
- - Microservice F - Run Weather Forecast : release-microservice-F
+ UI : [release-orchestrationengine](https://github.com/Ameya05/TeamOmni/tree/release-orchestrationengine)
+ - Orchestration Engine : [release-orchestrationengine](https://github.com/Ameya05/TeamOmni/tree/release-orchestrationengine)
+ - Microservice B - Data Ingestor : [release-microservice-B](https://github.com/Ameya05/TeamOmni/tree/release-microservice-B)
+ - Microservice C - Storm Detection : [release-microservice-C](https://github.com/Ameya05/TeamOmni/tree/release-microservice-C)
+ - Microservice D - Storm Clustering : [release-microservice-D](https://github.com/Ameya05/TeamOmni/tree/release-microservice-D)
+ - Microservice E - Forecast Trigger : [release-microservice-E](https://github.com/Ameya05/TeamOmni/tree/release-microservice-E)
+ - Microservice F - Run Weather Forecast : [release-microservice-F](https://github.com/Ameya05/TeamOmni/tree/release-microservice-F)
+
+* Each feature & Release branch has its own version of .travis.yml file, thereby allowing each component to be built and deployed independently.
+
+* Any code change (Push/Pull) to the release branch will invoke the CI/CD. 
 
 * A dummy deploy.txt file can be made and pushed into the root for each of these branches to initiate the Travis CI/AWS Code Deploy. <br /> Travis CI will first build/test it and then upload the zipped file to [Amazon S3](https://console.aws.amazon.com/s3/home?region=us-west-2#&bucket=sga-team-omni&prefix=). <br /> Travis CI will later invoke the AWS Codedeploy for application SGA-TeamOmni which will deploy the apps to the EC2 Ubuntu instance.
  
