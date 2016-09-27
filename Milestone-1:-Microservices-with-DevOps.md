@@ -15,9 +15,6 @@ Implementing mock services for a weather predictor using a microservice architec
 * Microservice E : Forecast Trigger
 * Microservice F : Run Weather Forecast
 
-The service can be accessed through the following link:
-
-
 
 ### UI: <br />
  Portal where the user sends a request to access the service.
@@ -66,3 +63,18 @@ Returns forecast outputs.
  Branch: feature-microservice-F  <br />
  Build : [![Build Status](https://api.travis-ci.org/airavata-courses/TeamOmni.svg?branch=feature-microservice-F)](https://travis-ci.org/airavata-courses/TeamOmni)  <br />
 Language and Framework: Java8, Jersey
+
+
+##Running the CI/CD flow
+* link to the original repo : https://github.com/airavata-courses/TeamOmni .<br /> link to forked repository: https://github.com/Ameya05/TeamOmni. 
+* Following are the release branches which need to be built for the respective components: <br />
+ - UI : release-orchestrationengine
+ - Orchestration Engine : release-orchestrationengine
+ - Microservice B - Data Ingestor : release-microservice-B
+ - Microservice C - Storm Detection : release-microservice-C
+ - Microservice D - Storm Clustering : release-microservice-D
+ - Microservice E - Forecast Trigger : release-microservice-E
+ - Microservice F - Run Weather Forecast : release-microservice-F
+
+* A dummy file can be made and pushed into each of these repositories to initiate build for each of them at Travis CI. Thus, the projects shall be uploaded on Amazon S3. AWS CodeDeploy is configured to deploy these projects on the EC2 instance
+ 
