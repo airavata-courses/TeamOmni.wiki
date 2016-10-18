@@ -1,5 +1,5 @@
 
-### [Application Link](http://ec2-54-70-147-185.us-west-2.compute.amazonaws.com:8080/orchestrationengine/DiagnoseWeather.html)
+### [Application Link](http://ec2-54-70-147-185.us-west-2.compute.amazonaws.com:8080/orchestrationengine/)
 
 Implementing mock services for a weather predictor using a microservice architecture.
 
