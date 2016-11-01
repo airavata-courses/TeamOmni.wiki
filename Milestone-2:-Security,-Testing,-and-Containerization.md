@@ -1,5 +1,7 @@
 
-### Create t2.large Ubuntu 14.04 EC2 Instance
+### Amazon EC2
+1. Create t2.large Ubuntu 14.04 EC2 Instance.
+2. Tag the instance with appropriate identifier. 
 
 ### Install the following requirements on he EC2 Instance using the linked scripts-
 1. [AWS CLI](https://raw.githubusercontent.com/airavata-courses/TeamOmni/master/scripts/requirements/AwsCliInstall.sh)  
