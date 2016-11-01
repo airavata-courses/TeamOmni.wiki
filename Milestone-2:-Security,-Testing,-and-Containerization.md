@@ -1,8 +1,18 @@
 
-### Requirements on Instance -
+### Create t2.large Ubuntu 14.04 EC2 Instance
+
+### Install the following requirements on he EC2 Instance using the linked scripts-
 1. [AWS CLI](https://raw.githubusercontent.com/airavata-courses/TeamOmni/master/scripts/requirements/AwsCliInstall.sh)  
 2. [Amazon CodeDeploy Agent](https://raw.githubusercontent.com/airavata-courses/TeamOmni/master/scripts/requirements/AwsCodeDeployInstall.sh)  
 3. [Docker](https://raw.githubusercontent.com/airavata-courses/TeamOmni/master/scripts/requirements/DockerInstall.sh)  
+
+### AWS CodeDeploy
+1. Create new Application and Deployment Group in AWS CodeDeploy.
+2. Link it to the created EC2 instance.
+
+### Travis Config
+1. Update the .travis.yml with the created Application & Deployment Group information.
+2. Commit and push the changes to Github.
 
 ##Running the CI/CD flow  
 
