@@ -7,8 +7,10 @@ There are 3 Production EC2 instances in which our microservices get deployed.
 Each EC2 instance has 1 of each Microservice running on it.
 i.e. 54.161.1.4 has one Microservice B, one Microservice C, one Microservice D, one Microservice E & one Microservice F running.
 
+### Zookeeper server & API Gateway
 The orchestration engine/API Gateway & Zookeeper server resides at 54.70.147.185. This EC2 instance is considered to be highly available.
 
+### Deployment / Registration Strategy
 The Deployment takes place one at a time on each EC2 instance. 
 During the app start, the microservice registers itself in the Zookeeper server and creates a zNode with the details of its Endpoint i.e. IP, Port and Workload.
 The API Gateway contacts the zookeeper server and fetches all registered instances of a particular microservice. It determines the one having lowest workload and then directly makes a call to the Endpoint.
