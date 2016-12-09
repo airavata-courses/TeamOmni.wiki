@@ -16,6 +16,10 @@
 1. Update the .travis.yml with the created Application & Deployment Group information.
 2. Commit and push the changes to Github.
 
+## Architecture
+
+![Milestone 2](http://imgur.com/a/DB8VJ)
+
 ##Running the CI/CD flow  
 
 * Following are the release branches which need to be built for the respective components: <br />
