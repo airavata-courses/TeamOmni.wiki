@@ -22,8 +22,10 @@ Fault Tolerance is implemented using Zookeeper. When the microservices start up,
 The Api gateway/ Orchestration engine always queries the Zookeeper server and looks at the nodes present for a certain microservice. This way, since if there is any fault with any microservice the node will no be present, the Orchestration engine will never be able to fetch a faulty microservice URL. Instead, it will only get the Healthy URLs.
 
 ### Service Discovery 
-Whenever a Microservice is initiated, it registers itself on the Zookeeper. To access a microservice, The orchestration engine hits the Zookeeper server, which directs it towards the requested service.
+Whenever a Microservice starts up, it registers itself on the Zookeeper by creating an ephemeral node. To access a microservice, The orchestration engine queries the Zookeeper server and gets the nodes registered for that microservice. Later, the  orchestration engine hits the microservice instance having a minimal workload.
 
+### Load Balancing
+Each node on Zookeeper is associated with a workload value, which defines the current load on that service instance. Whenever a microservice receives a request, it updates(increments) the workload value for it's node on Zookeeper. Later, after the request is processed, it again updates(decrements) the workload value. Hence, whenever the orchestration engine queies Zookeeper, it receives the nodes for the requested service and hits the service instance having the minimum workload value at that point.
 
 
 ##Running the CI/CD flow  
