@@ -18,7 +18,7 @@
 
 ## Architecture
 
-![Milestone 2](TeamOmni/Milestone Architectures/Milestone2.png)
+![Milestone 2](https://github.com/airavata-courses/TeamOmni/blob/master/Milestone%20Architectures/Milestone2.png)
 
 ##Running the CI/CD flow  
 
