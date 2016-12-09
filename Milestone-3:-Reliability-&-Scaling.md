@@ -17,6 +17,15 @@ The Deployment takes place one at a time on each EC2 instance.
  - The API Gateway contacts the zookeeper server and fetches all registered instances of a particular microservice.
  - It then determines the one having lowest workload and then directly makes a call to the Endpoint.
 
+### Fault Tolerance
+Fault Tolerance is implemented using Zookeeper. When the microservices start up, they register themselves in the zookeeper server by creating an ephemeral node. Once this is done, there is a session open between the microservice and zookeeper which keeps the node alive. If suppose there is any fault with the application and it shuts down, the session breaks and the ephemeral node is removed.
+The Api gateway/ Orchestration engine always queries the Zookeeper server and looks at the nodes present for a certain microservice. This way, since if there is any fault with any microservice the node will no be present, the Orchestration engine will never be able to fetch a faulty microservice URL. Instead, it will only get the Healthy URLs.
+
+### Service Discovery 
+Whenever a Microservice is initiated, it registers itself on the Zookeeper. To access a microservice, The orchestration engine hits the Zookeeper server, which directs it towards the requested service.
+
+
+
 ##Running the CI/CD flow  
 
 * Following are the release branches which need to be built for the respective components: <br />
