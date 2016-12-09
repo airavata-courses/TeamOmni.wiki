@@ -18,7 +18,7 @@
 
 ## Architecture
 
-![Milestone 2](http://imgur.com/a/DB8VJ)
+![Milestone 2](TeamOmni/Milestone Architectures/Milestone2.png)
 
 ##Running the CI/CD flow  
 
