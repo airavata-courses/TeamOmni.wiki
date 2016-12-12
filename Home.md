@@ -9,5 +9,5 @@
 * [Milestone 1](https://github.com/airavata-courses/TeamOmni/wiki/Milestone-1:-Microservices-with-DevOps)
 * [Milestone 2](https://github.com/airavata-courses/TeamOmni/wiki/Milestone-2:-Security,-Testing,-and-Containerization)
 * [Milestone 3](https://github.com/airavata-courses/TeamOmni/wiki/Milestone-3:-Reliability-&-Scaling)
-* Milestone 4
+* [Milestone 4](https://github.com/airavata-courses/TeamOmni/wiki/Milestone-4:-Asynchronous-Services-and-Experiment-Catalogs)
 
