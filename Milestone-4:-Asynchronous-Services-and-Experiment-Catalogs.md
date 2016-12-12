@@ -1,4 +1,4 @@
 
 ###Overview
-In this milestone, Microservice F i.e. StormForecast service submits asynchronous job submissions on a Mesos cluster. For communication with this Mesos cluster, we use an Apache Aurora Thrift client. 
+In this milestone, Microservice F i.e. StormForecast service submits asynchronous jobs on a Mesos cluster. For communicating with this Mesos cluster, we use an Apache Aurora Thrift client. 
 The user is able to monitor the progress of his job request simultaneously.
