@@ -8,7 +8,7 @@ There are 3 Production EC2 instances in which our microservices get deployed.
 Each EC2 instance has 1 of each Microservice running on it.
 i.e. 54.161.1.4 has one Microservice B, one Microservice C, one Microservice D, one Microservice E & one Microservice F running.
 
-### Architectures 
+### Architecture 
 ![](https://github.com/airavata-courses/TeamOmni/blob/master/Milestone%20Architectures/Milestone3.png)
 
 ### Zookeeper server & API Gateway
