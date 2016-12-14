@@ -1,9 +1,11 @@
 
+[Application link](http://ec2-54-70-147-185.us-west-2.compute.amazonaws.com:8080/orchestrationengine/)
+
 ### Amazon EC2
 There are 3 Production EC2 instances in which our microservices get deployed.
- - Team Omni Production: 54.161.1.4
- - Team Omni DR1: 54.197.155.250
- - Team Omni DR2: 54.158.12.209
+ - Team Omni Production: 54.158.13.195
+ - Team Omni DR1: 54.84.20.235
+ - Team Omni DR2: 54.174.28.219
 
 Each EC2 instance has 1 of each Microservice running on it.
 i.e. 54.161.1.4 has one Microservice B, one Microservice C, one Microservice D, one Microservice E & one Microservice F running.
