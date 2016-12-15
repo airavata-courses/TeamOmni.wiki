@@ -1,12 +1,12 @@
 
-###Overview
+###Overview  
 The Microservice F delegates jobs onto the Mesos cluster. We have used Apache Thrift & Aurora for scheduling jobs on Mesos.  
 
 ##UI  
 The users can see a history of all the jobs submitted by clicking the **See Job History** button on the UI.
 This has details of all jobs which that user has submitted. It also has a link to the output image of the job. 
 
-###Design Questions and Answers
+###Design Questions and Answers  
 - What are the job states on the Mesos cluster?  
 PENDING | ASSIGNED | STARTING | RUNNING | FINISHED | FAILED
 
