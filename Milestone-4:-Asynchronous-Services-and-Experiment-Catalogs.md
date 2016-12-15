@@ -1,6 +1,12 @@
 
 ##Overview  
 The Microservice F delegates jobs onto the Mesos cluster. We have used Apache Thrift & Aurora for scheduling jobs on Mesos.  
+The following components have been built for this milestone -  
+
+ - Orchestration Engine : [milestone4-orchestrationengine](https://github.com/airavata-courses/TeamOmni/tree/milestone4-orchestrationengine) [![Build Status](https://api.travis-ci.org/airavata-courses/TeamOmni.svg?branch=milestone4-orchestrationengine)](https://travis-ci.org/airavata-courses/TeamOmni)  
+ - Microservice F - Run Weather Forecast : [milestone4-microservice-F]
+(https://github.com/Ameya05/TeamOmni/tree/milestone4-microservice-F) [![Build Status](https://api.travis-ci.org/airavata-courses/TeamOmni.svg?branch=milestone4-microservice-F)](https://travis-ci.org/airavata-courses/TeamOmni)  
+
 
 ##UI  
 The users can see a history of all the jobs submitted by clicking the **See Job History** button on the UI.
