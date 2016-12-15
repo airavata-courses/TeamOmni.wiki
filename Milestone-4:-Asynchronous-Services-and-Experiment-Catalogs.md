@@ -1,14 +1,10 @@
 
 ###Overview
-In this milestone, Microservice F i.e. StormForecast service submits asynchronous jobs on a Mesos cluster. For communicating with this Mesos cluster, we use an Apache Aurora Thrift client. 
-The user is able to monitor the progress of his job request simultaneously.
+The Microservice F delegates jobs onto the Mesos cluster. We have used Apache Thrift & Aurora for scheduling jobs on Mesos.  
 
-###User Interface: Job Submission & Resubmission
-
-### Working: Connecting to Mesos Cluster and sending a Response
-Once a job request is received from the user, The mesos service is executed and returns an EventOutput. Changes are made on the database to reflect the current status
-
-
+##UI  
+The users can see a history of all the jobs submitted by clicking the **See Job History** button on the UI.
+This has details of all jobs which that user has submitted. It also has a link to the output image of the job. 
 
 ###Design Questions and Answers
 - What are the job states on the Mesos cluster?  
